@@ -171,9 +171,6 @@ class Solution2:
                         board[r][c] = 0
             return complete
 
-        def crush(crushed_set):
-            for (r, c) in crushed_set:
-                board[r][c] = 0
 
         def drop():
             for c in range(n):

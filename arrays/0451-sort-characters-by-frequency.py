@@ -30,7 +30,7 @@ class Solution:
 
         
         for i in range(len(s),0, - 1):
-            if i in buckets:
+            if buckets[i]:
                 for item in buckets[i]:
                     result += item * i
 

@@ -38,7 +38,7 @@ class Solution:
                 col.add(board[r][c])
 
         #the key is  (r//3, c//3)
-# Rows/Cols   0 1 2   3 4 5   6 7 8
+# Rows/Cols        0 1 2   3 4 5   6 7 8
 #               +-------+-------+-------+
 # 0 1 2         |  0 0 0|  1 1 1|  2 2 2|
 #               |  0 0 0|  1 1 1|  2 2 2|

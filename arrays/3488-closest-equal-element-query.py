@@ -71,7 +71,7 @@ class Solution:
         for i, num in enumerate(nums):
             positions[num].append(i)
         #step 2
-# For the element at index i, what is the nearest same-value index on the left
+        # For the element at index i, what is the nearest same-value index on the left
         leftNeighbor = [-1] * n 
         rightNeighbor = [-1] * n
 
@@ -88,11 +88,11 @@ class Solution:
 
                 #e.gnums = [1,3,1,4,1,3,2]
                 # positions = {
-#     1: [0,2,4], 
-#     3: [1,5],
-#     4: [3],
-#     2: [6]
-# }
+                    #     1: [0,2,4], 
+                    #     3: [1,5],
+                    #     4: [3],
+                    #     2: [6]
+                    # }
             m = len(arr)
 
             if m == 1:
@@ -100,8 +100,10 @@ class Solution:
 
             for i in range(m):
 
-                curr = arr[i] #index
-
+                curr = arr[i] #index <- curr is an index
+                #e.g   [1,3,1,4,1,3,2]
+                #for index 0 that has value 1, what is left of it, it is 4
+                #for index 0 that has value 1, what is right of it, it is 2
                 leftNeighbor[curr] = arr[(i - 1) % m]
                 rightNeighbor[curr] = arr[(i + 1) % m]
 
@@ -109,7 +111,7 @@ class Solution:
 
         for q in queries:
 
-            if leftNeighbor[q] == -1:
+            if leftNeighbor[q] == -1: #if appears only once we never assign neighbours
                 result.append(-1)
                 continue
 

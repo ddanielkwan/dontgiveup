@@ -16,8 +16,6 @@ from collections import defaultdict
 
 class Solution:
     def numIdenticalPairs(self, nums: list[int]) -> int:
-        
-
 
         pairs = 0
         hashmap = defaultdict(int)

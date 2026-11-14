@@ -21,11 +21,11 @@ class Solution:
         m, k, n = len(mat1), len(mat1[0]), len(mat2[0])
         result = [[0] * n for _ in range(m)]
         
-        for i in range(m):
-            for j in range(k):
+        for i in range(m): #for every row of matrix one
+            for j in range(k): #for every column of matrix one
                 if mat1[i][j] == 0:  # skip zeros
                     continue
-                for l in range(n):
+                for l in range(n): # for every column in the result matrix
                     result[i][l] += mat1[i][j] * mat2[j][l]
         
         return result

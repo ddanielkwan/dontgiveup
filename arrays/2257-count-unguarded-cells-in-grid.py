@@ -34,10 +34,11 @@ class Solution:
         for r,c in walls:
             grid[r][c] = 2
         #simulation
+
         def mark_guarded(r,c):
             #down
             for row in range(r+1, m): #+1 becase r is already where guard is 
-                if grid[row][c] in [1,2]:
+                if grid[row][c] in [1,2]: #stops at guard or wall
                     break
                 grid[row][c] = 3
             #up
@@ -59,6 +60,8 @@ class Solution:
 
         for r,c in guards:
             mark_guarded(r,c)
+
+
         res = 0
         for row in grid:
             for n in row:

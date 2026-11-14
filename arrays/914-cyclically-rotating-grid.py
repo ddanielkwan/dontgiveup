@@ -16,8 +16,10 @@
 # Example 1:
 
 
-# Input: grid = [[40,10],[30,20]], k = 1
-# Output: [[10,20],[40,30]]
+# Input: grid = [[40,10],
+#               [30,20]], k = 1
+# Output: [[10,20],
+#          [40,30]]
 # Explanation: The figures above represent the grid at every state.
 
 

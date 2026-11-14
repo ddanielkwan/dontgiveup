@@ -2,7 +2,8 @@
 
 # On each day, you may decide to buy and/or sell the stock. 
 # You can only hold at most one share of the stock at any time. 
-# However, you can sell and buy the stock multiple times on the same day, ensuring you never hold more than one share of the stock.
+# However, you can sell and buy the stock multiple times on the same day,
+#  ensuring you never hold more than one share of the stock.
 
 # Find and return the maximum profit you can achieve.
 
@@ -19,7 +20,10 @@
 #USE GREEDY
 class Solution:
     def maxProfit(self, prices: list[int]) -> int:
-
+            #greedy works b
+            #if 1 -> 5 = 4
+            #is the same as 2-1 3-2 + 4-3 + 5-4 = 4
+            
         profit = 0
         for i in range(len(prices)-1):
             if prices[i+1] > prices[i]:

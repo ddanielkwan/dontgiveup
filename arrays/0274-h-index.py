@@ -25,7 +25,7 @@ class Solution:
         #such that all h papers have at least h citations
 
         citations.sort(reverse=True)
-
+        #6, 5, 3, 1, 0 after sorting in reverse order
         #intutition: if we sort in reverse order
         #then we check
         #does first one have at least 1 citation,

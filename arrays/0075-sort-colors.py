@@ -39,7 +39,7 @@ class Solution:
         blue = len(nums) - 1 #set blue at end of list
 
 
-        while ptr <= blue:#iterate
+        while ptr <= blue:#iterate til blue because it will be sorted until then
 
             if nums[ptr] == 0 : #if current element is red move to front (safe) because we already compared all before
                 nums[red], nums[ptr] = nums[ptr], nums[red]

@@ -25,7 +25,7 @@ class Solution:
         seen = set()
         res = set()
 
-        for l in range(len(s) -9):
+        for l in range(len(s)-9):
             curr = s[l:l+10] 
             if curr in seen:
                 res.add(curr)
