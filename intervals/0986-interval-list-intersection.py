@@ -71,6 +71,7 @@ class Solution:
             start = max(startA, startB) #the later of the two starts
             end = min(endA, endB) #the earlier of the two ends
 
+            #[1,4] and [5,6] -> (5, 4)
             if start <= end: #[1,4] , [2,3] -> (2,3) start <= end they intersect
                 res.append([start, end])
             # endA < endB -> interval A ends first -> advance i

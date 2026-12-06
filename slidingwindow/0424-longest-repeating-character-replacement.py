@@ -2,7 +2,8 @@
 # You can choose any character of the string and change it to any other uppercase English character. 
 # You can perform this operation at most k times.
 
-# Return the length of the longest substring containing the same letter you can get after performing the above operations.
+# Return the length of the longest substring containing the same letter
+#  you can get after performing the above operations.
 
  
 
@@ -33,7 +34,8 @@ class Solution:
         for r in range(len(s)):
             count[s[r]] = 1 + count.get(s[r], 0)
 
-            #while window now valid
+            #while window not valid
+            # if the number of characters to change exceeds k, shrink the window from the left
             while (r - l + 1) - max(count.values()) > k:
                 count[s[l]] -= 1
                 l += 1
@@ -46,7 +48,8 @@ class Solution:
 
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        #use a hashmap to keep track of highesst frequency and if current window - maxfreq char is <= k we can continue
+        #use a hashmap to keep track of highesst frequency and
+        #  if current window - maxfreq char is <= k we can continue
 
         count = {}
 

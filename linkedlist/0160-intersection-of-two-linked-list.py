@@ -37,3 +37,5 @@ class Solution:
 
         return None
 
+
+# The reason we switch pointers when they reach the end is to make both pointers travel the exact same total distance, regardless of where the intersection is.

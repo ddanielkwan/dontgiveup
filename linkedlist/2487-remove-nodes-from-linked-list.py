@@ -63,7 +63,7 @@ class Solution:
         
         prev = None
         curr = newHead
-
+        #reverse again
         while curr :
             tmp = curr.next
             curr.next = prev

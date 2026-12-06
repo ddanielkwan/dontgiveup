@@ -17,7 +17,7 @@ class Solution:
     def longestPalindrome(self, s: str) -> str:
         res = ""
         maxLen = 0
-
+        #what is the longest from each index outwards
         for i in range(len(s)):
             #Odd length
             l,r = i, i + 1

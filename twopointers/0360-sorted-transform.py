@@ -36,7 +36,8 @@ class Solution:
             left_val = f(nums[left])
             right_val = f(nums[right])
 
-            if a >= 0: #[16,4,4,16] when a is postiive, the values on the end are large, so we are comparing which ones are largest to put at end
+            if a >= 0: #[16,4,4,16] when a is postiive, the values on the end are large, 
+                # so we are comparing which ones are largest to put at end
 
                 # bigger goes at back
                 if left_val > right_val:
@@ -49,7 +50,8 @@ class Solution:
                 idx -= 1
 
             else:
-                    # [-16,-4,-4,-16] when a is negative, value on end are smallest, so we are comparing which ones to put on left pointer
+                    # [-16,-4,-4,-16] when a is negative, value on end are smallest, 
+                    # so we are comparing which ones to put on left pointer
 
 
                 if left_val < right_val:

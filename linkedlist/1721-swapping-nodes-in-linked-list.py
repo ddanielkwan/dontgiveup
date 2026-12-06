@@ -33,7 +33,7 @@ class Solution:
             # We want slow to land exactly on the k-th node from the end
             fast= fast.next
             slow = slow.next
-
+        #jsut stiching teh values
         
 
         slow.val , first.val = first.val, slow.val

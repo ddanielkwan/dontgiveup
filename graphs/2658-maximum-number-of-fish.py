@@ -29,7 +29,7 @@ class Solution:
 
         #catch all fish at cell (rc)
         #or move to any adjacent water cell
-
+        #note any coordinate in a connect compnent gives same result
         #return maxiumum fish the fisher can ctch if start cell is optimal
         rows = len(grid)
         cols = len(grid[0])

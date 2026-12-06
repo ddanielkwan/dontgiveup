@@ -36,6 +36,8 @@ class Solution:
         
         curr = head
         #lets get the new head
+        #cant do for x i n range k becuse thats the end
+        #we need to move length - k - 1 steps to get to the node just before the new head
         for _ in range(length - k - 1):
             curr = curr.next
 

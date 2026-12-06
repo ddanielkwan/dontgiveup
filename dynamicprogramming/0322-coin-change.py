@@ -1,6 +1,8 @@
-# You are given an integer array coins representing coins of different denominations and an integer amount representing a total amount of money.
+# You are given an integer array coins representing coins of different denominations and an
+# integer amount representing a total amount of money.
 
-# Return the fewest number of coins that you need to make up that amount. If that amount of money cannot be made up by any combination of the coins, return -1.
+# Return the fewest number of coins that you need to make up that amount. 
+# If that amount of money cannot be made up by any combination of the coins, return -1.
 
 # You may assume that you have an infinite number of each kind of coin.
 
@@ -41,5 +43,9 @@ class Solution:
             for coin in coins: #For the current amount a, try every coin as the "last coin dropped.
                 if (a-coin) >= 0:
                     dp[a] = min(dp[a], 1 + dp[a-coin])
+
+                    #  note: where does the calculation of "2 coins" actually happen? We only do 4 - 2 = 2, so where do we count the second coin?
+
+#                   The answer is: the + 1 counts the coin we're currently using, and dp[a-coin] already contains the number of coins needed for the remaining amount.
         return dp[amount] if dp[amount] != amount + 1 else -1
 

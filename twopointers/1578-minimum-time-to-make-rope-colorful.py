@@ -18,7 +18,8 @@
 
 class Solution:
     def minCost(self, colors: str, neededTime: list[int]) -> int:
-        #if multiple adjacent balloons have the same color, we must remove all but one — and we should keep the one that’s most expensive to remove
+        #if multiple adjacent balloons have the same color, 
+        # we must remove all but one — and we should keep the one that’s most expensive to remove
         #Because removing cheaper ones costs less time
         #return the minimum time Bob needs to make the rope colorful
         timePointer = 0

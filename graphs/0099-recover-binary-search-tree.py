@@ -36,6 +36,12 @@ class Solution:
         # Notice:
         # 4 > 3
         # 3 > 2
+
+        # Inorder traversal of a BST should be sorted ascending.
+# Swapping two nodes creates at least one inversion (prev.val > node.val),
+# regardless of whether the values are positive or negative.
+# first = first misplaced node; second = last misplaced node
+#because we dont need to check for opposite sign
         self.first = None
         self.second = None
         self.prev = TreeNode(float("-inf"))

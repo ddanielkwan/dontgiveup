@@ -37,7 +37,7 @@ class Solution:
             counts[ord(s[r])- ord('a')] -= 1
 
             while min(counts) < k :
-                counts[ord(s[l])-ord('a')] += 1
+                counts[ord(s[l])-ord('a')] += 1 #add it back to the count as we are moving left pointer forward
                 l += 1
             res = min(res, len(s) - (r-l+1)) #basically max of(windowsize) r-l+1
         

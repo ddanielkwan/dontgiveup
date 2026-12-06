@@ -23,6 +23,49 @@
 
 
 
+
+class Solution:
+    def wallsAndGates(self, rooms: List[List[int]]) -> None:
+        """
+        Do not return anything, modify rooms in-place instead.
+        """
+        #Layered BFS
+        ROWS, COLS = len(rooms), len(rooms[0])
+        visit = set()
+        q = deque()
+
+        def addCell(r,c):
+            if (
+                min(r,c) < 0 or r == ROWS or c == COLS
+                or (r,c) in visit
+                or rooms[r][c] == -1
+            ):
+                return
+            
+            visit.add((r,c))
+            q.append((r,c))
+        
+        #Seed Gate:
+        for r in range(ROWS):
+            for c in range(COLS):
+                if rooms[r][c] == 0:
+                    visit.add((r,c))
+                    q.append((r,c))
+        
+        distance = -1
+        while q:
+            distance += 1
+            for _ in range(len(q)):
+                r,c = q.popleft()
+                rooms[r][c] = distance
+                addCell(r+1,c)
+                addCell(r-1,c)
+                addCell(r,c+1)
+                addCell(r,c-1)
+
+
+
+            
 class Solution:
     def islandsAndTreasure(self, grid: List[List[int]]) -> None:
         rows = len(grid)

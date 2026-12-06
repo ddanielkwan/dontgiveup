@@ -32,6 +32,7 @@ class Solution:
         #     return triangle[row][col] + min(dfs(row+1, col),dfs(row+1,col+1))
         # return dfs(0,0)
 
+        #dp here erpreensts the min path sum at that row
         dp = [0] * (len(triangle)+1) #ths is the row below
 
         for row in triangle[::-1]:

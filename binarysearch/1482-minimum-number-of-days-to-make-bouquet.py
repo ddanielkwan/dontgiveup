@@ -45,13 +45,14 @@ class Solution:
             for bloom in bloomDay:
 
                 if bloom <= day:
-                    flowers += 1
+                    flowers += 1 #this means a flwoer has bloomed THIS DAY, so if we keep
+                    #adding that means it is consectuive
 
                     if flowers == k: #consecutive flowers
                         bouquets += 1
                         flowers = 0
 
-                else:
+                else: #adjacent flowers broken, reset count
                     flowers = 0
 
             return bouquets >= m

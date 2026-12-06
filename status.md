@@ -128,34 +128,41 @@ June 15
 Nov 14 Status
 
 - Arrays 
-    - finished regular (55mins), need to go through starred and super (40mins)
+    - finished regular
+    - need to go in starred 
 `
 - Two Pointers 
-    - finsihed regular (30mins), finished starred ( 30mins)
+    - finsihed regular
+    - need to go into starred
 
 - Sliding Window 
-    - done regular (40mins)
+    - done regular
+    - need to go into starred
 
 - Stack 
     - done regular (25mins)
+    - need to do starred
 
 - Binary Search 
-    - regular (30mins)
+    - regular (30mins) 
+    - need to do starred
 
 - Linked List 
-    - done both regular and starred (55mins)
+    - done regular need starred
 
 - Trees 
-    - regular (50mins) starred not yet starred
+    - regular 
+    - didnt starred
 
 - Heaps 
-    - yup (1hour 10mins) except for ipo
+    - no starred
+
 
 - 1D Dynamic Programming 
-    - need to review some (45mins) not burst balloons
+    - need reivew
 
 - Intervals  
-    - yes all (40 mins)
+    - yes normal
 
 - 2D DP 
     - no (1hour) everything except for two fingers and max path score in grid
@@ -169,11 +176,10 @@ Nov 14 Status
     - yes regular (25mins)
 
 - Backtracking
-    - all (25mins)
+    - all (25mins) redo one of them
 
 - Graphs  
-    - stars and regular
-    - regular (1hour)
+    - regular 
 
 - Math and Geometry
     - sure

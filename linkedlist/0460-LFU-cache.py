@@ -12,7 +12,8 @@
 # The functions get and put must each run in O(1) average time complexity.
 
 class ListNode:
-
+    #node calss
+    #store key:value , frequency, and pointers for linked list
     def __init__(self, key, val):
         self.key = key
         self.val = val
@@ -28,11 +29,13 @@ class LinkedList:
         self.left.next = self.right
         self.right.prev = self.left
         self.size = 0
+        #deque linked list
 
     def length(self):
         return self.size
 
     def pushRight(self, node):
+        #add node to the right end of the linked list
         prev = self.right.prev
         prev.next = node
         node.prev = prev
@@ -67,11 +70,18 @@ class LFUCache:
         self.listMap = defaultdict(LinkedList)
 
     def counter(self, node):
+        #updatges the frequency of the node and moves it to the appropriate linked list
         cnt = node.freq #get the freq first
         self.listMap[cnt].pop(node)
-
+#         It checks two things:
+# 1. Was the node's frequency equal to the minimum frequency in the cache?
+# 2. After removing the node, is that frequency list now empty?
+# If both are true, the minimum frequency increases.
         if cnt == self.lfuCnt and self.listMap[cnt].length() == 0:
             self.lfuCnt += 1
+            # Great question. The reason we can safely do self.lfuCnt += 1 is
+            #  because we know the node we just removed was the only 
+            # node with the minimum frequency, and we're increasing that node's frequency by exactly 1.
 
         node.freq += 1
         self.listMap[node.freq].pushRight(node)
@@ -95,10 +105,11 @@ class LFUCache:
             return
 
         if len(self.nodeMap) == self.cap:
+            #left is least freq, right is most freq
             node = self.listMap[self.lfuCnt].popLeft()
             self.nodeMap.pop(node.key)
 
         node = ListNode(key, value)
         self.nodeMap[key] = node
         self.listMap[1].pushRight(node)
-        self.lfuCnt = 1
+        self.lfuCnt = 1 #reset the lowest frequency to 1 for the new node

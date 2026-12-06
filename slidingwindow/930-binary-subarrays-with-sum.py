@@ -52,3 +52,36 @@ class Solution:
         return helper(goal) - helper(goal-1)
         #limitation is beacuse tehre is 0, adding or subtracting 0 doesnt change sum
 
+#Why can't regular sliding window count exact sum?
+# Imagine your window currently looks like this:
+# [1, 0, 1, 0, 1]
+#  L           R
+
+
+# The sum is 3? No, it's actually 3? Let's count: 1 + 0 + 1 + 0 + 1 = 3.
+
+# We want sum = 2, so we move l forward and remove the first 1.
+
+# Now:
+# [1, 0, 1, 0, 1]
+#     L        R
+
+
+# The window is [0, 1, 0, 1].
+
+# Its sum is 2. Great!
+
+# But here's the interesting part.
+
+# We can move l forward one more position:
+# [1, 0, 1, 0, 1]
+#        L     R
+
+
+# The window is [1, 0, 1].
+
+# Its sum is ALSO 2!
+
+# Why? Because we removed a zero. Removing zero doesn't change the sum.
+
+# So we have TWO different valid subarrays ending at index 4:

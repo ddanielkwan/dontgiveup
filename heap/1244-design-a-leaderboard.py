@@ -19,7 +19,7 @@ class Leaderboard:
 
     def addScore(self, playerId: int, score: int) -> None:
         if playerId in self.scores:
-            self.sorted_scores.remove(self.scores[playerId])  # O(log n)
+            self.sorted_scores.remove(self.scores[playerId])  # O(log n) #removes one occurence
         self.scores[playerId] = self.scores.get(playerId, 0) + score
         self.sorted_scores.add(self.scores[playerId])         # O(log n)
 

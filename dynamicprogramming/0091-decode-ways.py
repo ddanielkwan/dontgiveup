@@ -42,13 +42,13 @@
 class Solution:
     def numDecodings(self, s: str) -> int:
         
-        dp = {len(s):1}
+        dp = {len(s):1} #one way to decode an empty string
 
-        for i in range(len(s)-1,-1,-1):
+        for i in range(len(s)-1,-1,-1): #staart from the end of the string and move backwards
             if s[i] == "0": #0 cannot be decode by itself
                 dp[i] = 0
             else:  #how many ways can i decode starting at index i , that depends on from the back
-                dp[i] = dp[i+1]
+                dp[i] = dp[i+1] #at least we can decode s[i] as a single character
             
             if i + 1 < len(s) and (s[i]=="1" or (s[i]=="2" and s[i+1] in "0123456")):
                 dp[i] += dp[i+2]

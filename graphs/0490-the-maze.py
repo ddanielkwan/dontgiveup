@@ -45,7 +45,7 @@ class Solution:
             currentSpot = q.popleft()
             if currentSpot[0] == destination[0] and currentSpot[1] == destination[1]:
                 return True
-            
+            #get the options which are the four directions end
             for i in range(4):
                 r = currentSpot[0]
                 c = currentSpot[1]

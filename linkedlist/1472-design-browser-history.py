@@ -26,6 +26,7 @@ class BrowserHistory:
         
 
     def visit(self, url: str) -> None:
+        #is now the msot foreard
         self.curr.next = ListNode(url, self.curr)
         self.curr = self.curr.next
 

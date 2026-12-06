@@ -25,6 +25,8 @@ class Solution:
 
         if not root:
             return
+        #node is iterator
+        
         def dfs(node, p, q ):
 
             if not node:

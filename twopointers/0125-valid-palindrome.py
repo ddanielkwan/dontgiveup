@@ -14,8 +14,7 @@
 
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        def isPaliRecursive(self,s, l: int, r: int):
-              s.replace(', :', "")
+      
 
         #recursively
         return self.isPaliRecursive(s,0 ,len(s)-1)

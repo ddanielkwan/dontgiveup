@@ -35,6 +35,10 @@ class Solution:
 
         for employee in employees:
             employeeMap[employee.id] = employee
+            #employeeMap = {
+    # 10: Employee(10, 5, [20]),
+    # 20: Employee(20, 3, [])
+# }
             
         totalImportance = 0
         def dfs(employee):

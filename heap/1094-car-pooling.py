@@ -36,11 +36,17 @@ class Solution:
         minheap = [] #to, source, numpassengers
         #we will need a minheap to track the earliest end times, this will tell us when to pop and remove these passengers
         #intution we are storing the min values
+
+        # Min heap tracks the earliest dropoff locations.
+# This tells us when passengers will leave the car,
+# freeing up capacity for future pickups.
         
         for numpassengers, source, to in trips:
             currentCapacity += numpassengers
 
             while minheap and minheap[0][0] <= source: #theyve arrived
+                # Drop off passengers whose destination is at or before
+# the current pickup location.
                 _, _, passengers = heapq.heappop(minheap)
                 currentCapacity -= passengers
             

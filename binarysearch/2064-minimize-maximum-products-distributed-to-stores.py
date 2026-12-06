@@ -23,7 +23,12 @@
 # The maximum number of products given to any store is max(2, 3, 3, 3, 3, 3) = 3.
 
 
+
+# Binary search the minimum maximum products per store; 
+# for a given limit m, calculate how many stores each product type needs using ceil(q / m).
 class Solution:
+
+    # f every store can hold at most m products, how many stores would I need to distribute everything?
     def minimizedMaximum(self, n: int, quantities: List[int]) -> int:
         
         def canDistribute(m):

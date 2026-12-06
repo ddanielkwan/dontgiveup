@@ -67,3 +67,25 @@ class Solution:
             k = k - 1
 
         return ans
+
+#use vistied
+#     We start at (0, 0) because it has the smallest sum.
+
+# From (0, 0), we add:
+# - (1, 0) → sum 9
+# - (0, 1) → sum 5
+# 2. Where do duplicates happen?
+# Suppose we eventually process (1, 1).
+
+# We could have reached (1, 1) in TWO ways:
+# Path 1: Move down, then right
+# (0,0)
+# (1,0)
+# (1,1)
+
+
+
+# Path 2: Move right, then down
+# (0,0)
+# (0,1)
+# (1,1)

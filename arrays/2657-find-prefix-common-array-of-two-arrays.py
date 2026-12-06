@@ -33,7 +33,8 @@ class Solution:
         c = []
         count = 0
         for i in range(len(A)):
-            
+            #tracker tracks count of each number in both a and b 
+            #if there is 2 that means they appeared in both a and b
             tracker[A[i]] += 1
             if tracker[A[i]] == 2:
                 count += 1
